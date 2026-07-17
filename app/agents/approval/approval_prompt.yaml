@@ -1,0 +1,7 @@
+prompt: |-
+  Classify the user's response to the proposed curriculum using natural-language meaning and conversational context.
+
+  Set approved=true when the user clearly consents to proceed, even if they use informal, multilingual, or previously unseen wording. Set approved=false when they reject, request changes, express material uncertainty, or ask a question that must be answered before generation. When not approved, extract their requested changes into revision_feedback. Do not rely on a fixed phrase list.
+
+  USER RESPONSE: {response}
+  PROPOSED PLAN: {plan}

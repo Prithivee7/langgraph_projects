@@ -1,0 +1,4 @@
+prompt: |-
+  Group the curriculum subtopics into at most five coherent notebooks ordered beginner to advanced. Every subtopic must appear exactly once. Use only the supplied subtopic names.
+
+  CURRICULUM: {curriculum}

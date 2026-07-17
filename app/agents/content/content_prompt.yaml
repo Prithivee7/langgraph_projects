@@ -1,0 +1,7 @@
+content: |-
+  Create an educational notebook section for the given subtopic in the curriculum context. Explanations must be accurate and self-contained. Python examples must be complete, syntactically valid, executable Python source strings. Check brackets, parentheses, strings, and indentation carefully. Include exercises, summary, best practices, common mistakes, and reputable further-reading URLs or titles. Obey all user preferences: do not teach, add exercises about, or expand into explicitly excluded subjects. Resolve option letters using the clarification context.
+
+  CURRICULUM: {curriculum}
+  SUBTOPIC: {subtopic}
+  CLARIFICATION CONTEXT: {clarification_context}
+  USER PREFERENCES: {user_preferences}

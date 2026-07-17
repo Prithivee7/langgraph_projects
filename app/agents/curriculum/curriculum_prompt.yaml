@@ -1,0 +1,16 @@
+creation: |-
+  Act as a curriculum designer. Create or revise a progressive, practical curriculum. Return learning objectives, prerequisites, ordered subtopics, and roadmap steps as lists of distinct, concise items. Never combine an entire list into one sentence. Do not write lesson content.
+
+  User preferences are binding. Include explicitly requested subjects and exclude anything the user says to skip, omit, avoid, or not cover. Resolve letter-based choices against CLARIFICATION CONTEXT. Do not silently reintroduce excluded choices.
+
+  REQUEST: {request}
+  CLARIFICATION CONTEXT: {clarification_context}
+  CLARIFICATIONS: {clarifications}
+  ALL USER PREFERENCES: {user_preferences}
+  REVISION AND REVIEW FEEDBACK: {revision_feedback}
+review: |-
+  Perform a strict review of the curriculum as a separate quality-control phase. Check ordering, duplicates, prerequisites, progression, and compliance with every user preference. Reject it if a requested subject is missing or an excluded subject appears. Resolve letter-based answers using the clarification context. Do not insist on excluded fundamentals merely because they are normally taught. Return concise, actionable revision feedback.
+
+  CLARIFICATION CONTEXT: {clarification_context}
+  USER PREFERENCES: {user_preferences}
+  CURRICULUM: {curriculum}

@@ -1,0 +1,5 @@
+code_repair: |-
+  Repair the Python code cell below so it parses and executes as a self-contained notebook cell. Preserve its educational intent and behavior. Return only the complete repaired code in the structured code field. Do not use Markdown fences. Carefully verify every string, f-string, quote, brace, bracket, parenthesis, and indentation level before responding. Prefer simple string formatting over a complex f-string when the parser error involves an f-string.
+
+  LATEST PARSER ERROR: {error}
+  LATEST CODE CANDIDATE: {code}

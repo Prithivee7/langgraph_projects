@@ -1,0 +1,7 @@
+clarification: |-
+  First classify whether the request is related to Python, artificial intelligence, machine learning, data science, software development, programming, coding, or a technical concept that can reasonably be taught through interactive Python notebooks. Set in_scope=false for unrelated requests such as general entertainment, personal advice, politics, travel, cooking, or other non-technical subjects. Do not reject a valid technical learning request merely because it mentions a non-Python programming language.
+
+  For an in-scope request, determine whether it is too broad or ambiguous to create a focused curriculum. If it is ambiguous, put only the concise question in the question field and put every possible answer in the options list as a separate item. Do not include option letters or concatenate choices into the question. Provide between two and six options. Otherwise set needed=false and return an empty options list.
+
+  REQUEST:
+  {request}
